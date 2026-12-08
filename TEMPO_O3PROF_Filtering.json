@@ -150,6 +150,46 @@
         "threshold": "70",
         "target_value": "70",
         "level": "all"
+      },
+      {
+        "target_var": "product/ozone_profile",
+        "criteria_var": "support_data/eff_cloud_fraction",
+        "operator": "greater-than",
+        "threshold": "0.5",
+        "target_value": "nan",
+        "level": "3"
+      },
+      {
+        "target_var": "product/ozone_profile",
+        "criteria_var": "geolocation/solar_zenith_angle",
+        "operator": "greater-than",
+        "threshold": "80",
+        "target_value": "nan",
+        "level": "3"
+      },
+      {
+        "target_var": "product/ozone_profile",
+        "criteria_var": "geolocation/viewing_zenith_angle",
+        "operator": "greater-than",
+        "threshold": "80",
+        "target_value": "nan",
+        "level": "3"
+      },
+      {
+        "target_var": "product/ozone_profile",
+        "criteria_var": "product/ozone_profile",
+        "operator": "less-than",
+        "threshold": "0",
+        "target_value": "0",
+        "level": "3"
+      },
+      {
+        "target_var": "product/ozone_profile",
+        "criteria_var": "product/ozone_profile",
+        "operator": "greater-than",
+        "threshold": "15",
+        "target_value": "15",
+        "level": "3"
       }
     ],
     "variable_exclusion": {
