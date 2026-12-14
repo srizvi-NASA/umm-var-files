@@ -2,7 +2,7 @@
   "metadata": {
     "mission": "SWOT",
     "product": "L2_LR_SSH",
-    "config_tpye": "filtering",
+    "config_type": "filtering",
     "schema_version": "1.0"
   },
   "filters": {
